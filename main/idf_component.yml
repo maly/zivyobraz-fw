@@ -1,0 +1,60 @@
+# IDF Component Manager configuration for ZivyObraz
+# Add this file to main/idf_component.yml
+
+dependencies:
+  espressif/arduino-esp32:
+    version: "^3.0"
+    override_path: "${IDF_PATH}/../components/arduino-esp32"
+  
+  # WiFi management
+  # (included in arduino-esp32)
+  
+  # JSON library
+  bblanchon/ArduinoJson:
+    version: "^7.2"
+    
+  # PNG decoder
+  kikuchan98/pngle:
+    version: "^1.1"
+    
+  # Display libraries - will be auto-fetched
+  zinggjm/GxEPD2:
+    version: "^1.6"
+    
+  # QR Code generation
+  # (QRCodeGenerator is bundled)
+  
+  # Sensor libraries
+  adafruit/Adafruit_GFX:
+    version: "^1.11"
+    
+  adafruit/Adafruit_SHT4x:
+    version: "^1.0"
+    
+  adafruit/Adafruit_BME280:
+    version: "^2.3"
+    
+  sparkfun/SparkFun_SCD4x_Arduino_Library:
+    version: "^1.1"
+    
+  sensirion/Sensirion_I2C_STCC4:
+    version: "^1.0"
+    
+  # Fuel gauge for ESPink V3
+  sparkfun/SparkFun_MAX1704x_Fuel_Gauge_Arduino_Library:
+    version: "^1.0"
+    
+  # NeoPixel for ES3ink
+  adafruit/Adafruit_NeoPixel:
+    version: "^1.12"
+    
+  # Improv WiFi Library
+  jnthas/Improv_WiFi_Library:
+    version: "^0.0"
+    
+  # ESpressif IDF components (built-in)
+  espressif/esp_wifi:
+    version: "~3.4"
+    
+  espressif/freertos:
+    version: "~3.0"
